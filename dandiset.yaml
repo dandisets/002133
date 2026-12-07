@@ -44,8 +44,8 @@ assetsSummary:
   - ElectrodeGroup
 citation: Aliyam Veetil Zynudheen, Athil Althaf; Strube-Bloss, Martin; Dürr, Volker;
   Nicolaidou, Andrea Rafaela; Groh, Claudia; Rössler, Wolfgang (2026) Olfactory-visual
-  integration in Honeybee mushroom body output neurons (Version draft) [Data set].
-  DANDI Archive. https://dandiarchive.org/dandiset/002133/draft
+  integration in Honeybee mushroom body output neurons (Version 0.261207.1508) [Data
+  set]. DANDI Archive. https://doi.org/10.48324/dandi.002133/0.261207.1508
 contributor:
 - affiliation:
   - identifier: https://ror.org/02hpadn98
@@ -132,6 +132,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-12-07T10:45:45.086253+00:00'
+datePublished: '2026-12-07T15:08:07.183902+00:00'
 description: 'Extracellular multi-unit recordings from Mushroom Body Output Neurons
   in honeybee foragers. Spike timings and firing rates of the MBON units with respect
   to 3 different light stimuli (blue, UV, green), 3 different odours (peppermint,
@@ -141,8 +142,9 @@ description: 'Extracellular multi-unit recordings from Mushroom Body Output Neur
   of the published article "Form informs function: innervation patterns of projection
   neurons correspond to response profiles of mushroom body output neurons during olfactory-visual
   integration'
+doi: 10.48324/dandi.002133/0.261207.1508
 ethicsApproval: []
-id: DANDI:002133/draft
+id: DANDI:002133/0.261207.1508
 identifier: DANDI:002133
 keywords:
 - 'apis mellifera '
@@ -153,10 +155,22 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/002133/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/002133/0.261207.1508/assets.yaml
 name: Olfactory-visual integration in Honeybee mushroom body output neurons
 protocol:
 - https://doi.org/10.3389/fphys.2026.1898182
+publishedBy:
+  endDate: '2026-12-07T15:08:07.183902+00:00'
+  id: urn:uuid:ff3944d1-0198-45dc-9cd1-9830c58a1ab6
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-07T15:08:07.183902+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:96d69dd9-c4e6-4b70-8752-2085ccc753a7
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - name: 'Form informs function: innervation patterns of projection neurons correspond
     to response profiles of mushroom body output neurons during olfactory-visual integration'
@@ -169,6 +183,6 @@ schemaKey: Dandiset
 schemaVersion: 0.7.0
 studyTarget:
 - multisensory integration in insects
-url: https://dandiarchive.org/dandiset/002133/draft
-version: draft
+url: https://dandiarchive.org/dandiset/002133/0.261207.1508
+version: 0.261207.1508
 wasGeneratedBy: []
