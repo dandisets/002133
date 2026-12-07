@@ -43,9 +43,9 @@ assetsSummary:
   - ProcessingModule
   - ElectrodeGroup
 citation: Aliyam Veetil Zynudheen, Athil Althaf; Strube-Bloss, Martin; Dürr,Volker;
-  Nicolaidou, Andrea Rafaela; Rössler, Wolfgang (2026) Olfactory-visual integration
-  in Honeybee mushroom body output neurons (Version draft) [Data set]. DANDI Archive.
-  https://dandiarchive.org/dandiset/002133/draft
+  Nicolaidou, Andrea Rafaela; Groh, Claudia; Rössler, Wolfgang (2026) Olfactory-visual
+  integration in Honeybee mushroom body output neurons (Version draft) [Data set].
+  DANDI Archive. https://dandiarchive.org/dandiset/002133/draft
 contributor:
 - affiliation:
   - identifier: https://ror.org/02hpadn98
@@ -107,6 +107,7 @@ contributor:
     schemaKey: Affiliation
   email: claudia.groh-baumann@uni-wuerzburg.de
   identifier: 0000-0002-1113-0148
+  includeInCitation: true
   name: Groh, Claudia
   roleName:
   - dcite:Author
