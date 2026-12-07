@@ -4,7 +4,8 @@
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
 about:
-- name: 'Mushroom body '
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001058
+  name: mushroom body
   schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
