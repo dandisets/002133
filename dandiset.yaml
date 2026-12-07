@@ -7,6 +7,11 @@ about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
+acknowledgement: We thank Nils Hasenbein and Stephan Unger for beekeeping at Bielefeld
+  University, Tanja Bloss for imaging and Florian Paul Schmidt for technical support.
+  We acknowledge the financial support of the German Research Foundation (DFG) and
+  the Open Access Publication Fund of Bielefeld University for the article processing
+  charge.
 assetsSummary:
   approach:
   - name: electrophysiological approach
@@ -112,6 +117,7 @@ contributor:
   - dcite:Conceptualization
   - dcite:FundingAcquisition
   schemaKey: Person
+- {}
 dateCreated: '2026-12-07T10:45:45.086253+00:00'
 description: 'Extracellular multi-unit recordings from Mushroom Body Output Neurons
   in honeybee foragers. Spike timings and firing rates of the MBON units with respect
@@ -125,11 +131,18 @@ description: 'Extracellular multi-unit recordings from Mushroom Body Output Neur
 ethicsApproval: []
 id: DANDI:002133/draft
 identifier: DANDI:002133
+keywords:
+- 'apis mellifera '
+- mushroom body output neurons
+- olfaction
+- vision
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/002133/versions/draft/assets/
 name: Olfactory-visual integration in Honeybee mushroom body output neurons
+protocol:
+- https://doi.org/10.3389/fphys.2026.1898182
 relatedResource:
 - name: 'Form informs function: innervation patterns of projection neurons correspond
     to response profiles of mushroom body output neurons during olfactory-visual integration'
