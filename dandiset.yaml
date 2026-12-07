@@ -42,7 +42,7 @@ assetsSummary:
   - Units
   - ProcessingModule
   - ElectrodeGroup
-citation: Aliyam Veetil Zynudheen, Athil Althaf; Strube-Bloss, Martin; Dürr,Volker;
+citation: Aliyam Veetil Zynudheen, Athil Althaf; Strube-Bloss, Martin; Dürr, Volker;
   Nicolaidou, Andrea Rafaela; Groh, Claudia; Rössler, Wolfgang (2026) Olfactory-visual
   integration in Honeybee mushroom body output neurons (Version draft) [Data set].
   DANDI Archive. https://dandiarchive.org/dandiset/002133/draft
@@ -85,7 +85,7 @@ contributor:
   email: volker.duerr@uni-bielefeld.de
   identifier: 0000-0001-9239-4964
   includeInCitation: true
-  name: Dürr,Volker
+  name: Dürr, Volker
   roleName:
   - dcite:Author
   - dcite:Conceptualization
