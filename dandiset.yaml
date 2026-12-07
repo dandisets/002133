@@ -127,7 +127,7 @@ contributor:
   schemaKey: Person
 - awardNumber: 1334/4-1
   identifier: https://ror.org/018mejw64
-  name: Deutsche Forschungsgemeinschaft
+  name: Deutsche Forschungsgemeinschaft FOR5424
   roleName:
   - dcite:Funder
   schemaKey: Organization
@@ -149,6 +149,7 @@ keywords:
 - mushroom body output neurons
 - olfaction
 - vision
+- multi-unit recordings
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
