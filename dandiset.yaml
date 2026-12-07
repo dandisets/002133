@@ -3,7 +3,9 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
-about: []
+about:
+- name: 'Mushroom body '
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -50,6 +52,7 @@ contributor:
     schemaKey: Affiliation
   awardNumber: ''
   email: athil.aliyam@uni-bielefeld.de
+  identifier: 0009-0005-5299-3440
   includeInCitation: true
   name: Aliyam Veetil Zynudheen, Athil Althaf
   roleName:
@@ -58,6 +61,7 @@ contributor:
   - dcite:DataCurator
   - dcite:FormalAnalysis
   - dcite:Methodology
+  - dcite:Author
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/02hpadn98
@@ -71,6 +75,7 @@ contributor:
   - dcite:ContactPerson
   - dcite:Author
   - dcite:FundingAcquisition
+  - dcite:Supervision
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/02hpadn98
@@ -110,6 +115,7 @@ contributor:
     name: University of Würzburg
     schemaKey: Affiliation
   email: wolfgang.roessler@uni-wuerzburg.de
+  identifier: 0000-0002-6182-2476
   includeInCitation: true
   name: Rössler, Wolfgang
   roleName:
@@ -117,7 +123,12 @@ contributor:
   - dcite:Conceptualization
   - dcite:FundingAcquisition
   schemaKey: Person
-- {}
+- awardNumber: 1334/4-1
+  identifier: https://ror.org/018mejw64
+  name: Deutsche Forschungsgemeinschaft
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-12-07T10:45:45.086253+00:00'
 description: 'Extracellular multi-unit recordings from Mushroom Body Output Neurons
   in honeybee foragers. Spike timings and firing rates of the MBON units with respect
