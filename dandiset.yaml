@@ -42,8 +42,8 @@ assetsSummary:
   - Units
   - ProcessingModule
   - ElectrodeGroup
-citation: Aliyam Veetil Zynudheen, Athil Althaf; Strube-Bloss, Martin; Dürr, Volker;
-  Nicolaidou, Andrea Rafaela; Groh, Claudia; Rössler, Wolfgang (2026) Olfactory-visual
+citation: Aliyam Veetil Zynudheen, Athil Althaf; Nicolaidou, Andrea Rafaela; Groh,
+  Claudia; Dürr, Volker; Rössler, Wolfgang; Strube-Bloss, Martin (2026) Olfactory-visual
   integration in Honeybee mushroom body output neurons (Version draft) [Data set].
   DANDI Archive. https://dandiarchive.org/dandiset/002133/draft
 contributor:
@@ -63,32 +63,6 @@ contributor:
   - dcite:FormalAnalysis
   - dcite:Methodology
   - dcite:Author
-  schemaKey: Person
-- affiliation:
-  - identifier: https://ror.org/02hpadn98
-    name: Bielefeld University
-    schemaKey: Affiliation
-  email: martin.strube-bloss@uni-bielefeld.de
-  identifier: 0000-0001-8264-7534
-  includeInCitation: true
-  name: Strube-Bloss, Martin
-  roleName:
-  - dcite:ContactPerson
-  - dcite:Author
-  - dcite:FundingAcquisition
-  - dcite:Supervision
-  schemaKey: Person
-- affiliation:
-  - identifier: https://ror.org/02hpadn98
-    name: Bielefeld University
-    schemaKey: Affiliation
-  email: volker.duerr@uni-bielefeld.de
-  identifier: 0000-0001-9239-4964
-  includeInCitation: true
-  name: Dürr, Volker
-  roleName:
-  - dcite:Author
-  - dcite:Conceptualization
   schemaKey: Person
 - affiliation:
   - identifier: https://ror.org/00fbnyb24
@@ -113,6 +87,18 @@ contributor:
   - dcite:Author
   schemaKey: Person
 - affiliation:
+  - identifier: https://ror.org/02hpadn98
+    name: Bielefeld University
+    schemaKey: Affiliation
+  email: volker.duerr@uni-bielefeld.de
+  identifier: 0000-0001-9239-4964
+  includeInCitation: true
+  name: Dürr, Volker
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  schemaKey: Person
+- affiliation:
   - identifier: https://ror.org/00fbnyb24
     name: University of Würzburg
     schemaKey: Affiliation
@@ -124,6 +110,20 @@ contributor:
   - dcite:Author
   - dcite:Conceptualization
   - dcite:FundingAcquisition
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/02hpadn98
+    name: Bielefeld University
+    schemaKey: Affiliation
+  email: martin.strube-bloss@uni-bielefeld.de
+  identifier: 0000-0001-8264-7534
+  includeInCitation: true
+  name: Strube-Bloss, Martin
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  - dcite:FundingAcquisition
+  - dcite:Supervision
   schemaKey: Person
 - awardNumber: 1334/4-1
   identifier: https://ror.org/018mejw64
